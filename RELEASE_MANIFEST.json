@@ -4,12 +4,12 @@
   "artifacts": [
     {
       "platform": "android",
-      "file": "NeonChat-1.0.0-build18-Android.apk",
+      "file": "NeonChat-1.0.0-build19-Android.apk",
       "version": "1.0.0",
-      "sha256": "bc496eea3ba7b277119a49b51f0c2c772a2171d244f13f800bf7eca3bfcf2682",
-      "size_bytes": 297132755,
+      "sha256": "0dba9e79a827d51e1bbad48cb48af12482dc5c0082795288664a8e3e238eec85",
+      "size_bytes": 297182427,
       "storage": "git-lfs",
-      "build": 18,
+      "build": 19,
       "architecture": [
         "arm64",
         "armeabi-v7a",
@@ -35,12 +35,12 @@
     },
     {
       "platform": "windows",
-      "file": "NeonChat-1.0.0-build1-Windows-x64-Setup.exe",
+      "file": "NeonChat-1.0.0-build2-Windows-x64-Setup.exe",
       "version": "1.0.0",
-      "sha256": "b90743e520ba004d2c88220cd09553b41496619f35ea790dde2864a5bde0ceea",
-      "size_bytes": 52773653,
+      "sha256": "2bc7a465bb88a2c18f589e39d26239c54bd241579b56b3b692fbcaf95c02b204",
+      "size_bytes": 53245339,
       "storage": "git-lfs",
-      "build": 1,
+      "build": 2,
       "architecture": "x64",
       "published": true,
       "valid": true

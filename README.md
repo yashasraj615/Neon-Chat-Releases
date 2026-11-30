@@ -4,8 +4,8 @@ Official public distribution files for NeonChat. Application source remains priv
 
 | Platform | Version / build | Installer | Architecture |
 | --- | --- | --- | --- |
-| Android | 1.0.0 / 18 | NeonChat-1.0.0-build18-Android.apk | arm64, armv7, x86_64 |
-| Windows | 1.0.0 / 1 | NeonChat-1.0.0-build1-Windows-x64-Setup.exe | x64 |
+| Android | 1.0.0 / 19 | NeonChat-1.0.0-build19-Android.apk | arm64, armv7, x86_64 |
+| Windows | 1.0.0 / 2 | NeonChat-1.0.0-build2-Windows-x64-Setup.exe | x64 |
 | macOS | 1.0.1 / 5 | NeonChat-1.0.1-build5-macOS.dmg | Apple silicon and Intel |
 
 No signed distributable iOS package is available. iOS remains Coming Soon.
@@ -14,7 +14,7 @@ No signed distributable iOS package is available. iOS remains Coming Soon.
 
 `SHA256SUMS.txt` and the manifest record the actual installer SHA-256 hashes. With materialized files, run `shasum -a 256 -c SHA256SUMS.txt` on macOS/Linux, or `Get-FileHash <installer> -Algorithm SHA256` on Windows. Checksums prove byte agreement, not publisher trust.
 
-Android build 18 uses the original Neon Chat sign-in form for Clerk passwords and verification codes. The signed APK contains public client configuration, three ABIs, and 16 KiB ZIP alignment. An in-place update and app launch passed on an Android emulator. macOS disk-image integrity and deep strict code signature verify; its embedded app is universal 1.0.1 build 5 with the NeonChat icon. The DMG is ad-hoc signed, not notarized. Windows is the supplied PE/Inno Setup installer matching the successful packaging record and companion x64 app 1.0.0+1; it is unsigned. Windows runtime was not repeated on the publisher's Mac. Publishing these packages does not claim fresh messaging, calling or notification tests.
+Android build 19 retains the native Neon Chat sign-in and adds an update checker. The signed APK passed an in-place emulator install, with the existing application ID and signer, three ABIs, and 16 KiB ZIP alignment. Windows build 2 passed a native build and an in-place install over build 1 in a test directory. The Windows installer is unsigned. The existing macOS build 5 is universal, ad-hoc signed and without notarization. These checks cover packaging and installation.
 
 Older Android build14 is deliberately excluded because it contained a server credential. Never add it or any unreviewed original. Originals are preserved privately.
 
