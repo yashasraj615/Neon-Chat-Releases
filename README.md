@@ -4,7 +4,7 @@ Official public distribution files for NeonChat. Application source remains priv
 
 | Platform | Version / build | Installer | Architecture |
 | --- | --- | --- | --- |
-| Android | 1.0.0 / 19 | NeonChat-1.0.0-build19-Android.apk | arm64, armv7, x86_64 |
+| Android | 1.0.0 / 20 | NeonChat-1.0.0-build20-Android.apk | arm64, armv7, x86_64 |
 | Windows | 1.0.0 / 2 | NeonChat-1.0.0-build2-Windows-x64-Setup.exe | x64 |
 | macOS | 1.0.1 / 5 | NeonChat-1.0.1-build5-macOS.dmg | Apple silicon and Intel |
 
@@ -14,7 +14,7 @@ No signed distributable iOS package is available. iOS remains Coming Soon.
 
 `SHA256SUMS.txt` and the manifest record the actual installer SHA-256 hashes. With materialized files, run `shasum -a 256 -c SHA256SUMS.txt` on macOS/Linux, or `Get-FileHash <installer> -Algorithm SHA256` on Windows. Checksums prove byte agreement, not publisher trust.
 
-Android build 19 retains the native Neon Chat sign-in and adds an update checker. The signed APK passed an in-place emulator install, with the existing application ID and signer, three ABIs, and 16 KiB ZIP alignment. Windows build 2 passed a native build and an in-place install over build 1 in a test directory. The Windows installer is unsigned. The existing macOS build 5 is universal, ad-hoc signed and without notarization. These checks cover packaging and installation.
+Android build 20 retains the native Neon Chat sign-in and adds an update checker. The signed APK passed an in-place emulator install, with the existing application ID and signer, three ABIs, and 16 KiB ZIP alignment. Windows build 2 passed a native build and an in-place install over build 1 in a test directory. The Windows installer is unsigned. The existing macOS build 5 is universal, ad-hoc signed and without notarization. These checks cover packaging and installation.
 
 Older Android build14 is deliberately excluded because it contained a server credential. Never add it or any unreviewed original. Originals are preserved privately.
 

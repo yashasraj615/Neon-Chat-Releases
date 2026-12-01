@@ -1,3 +1,3 @@
-0dba9e79a827d51e1bbad48cb48af12482dc5c0082795288664a8e3e238eec85  NeonChat-1.0.0-build19-Android.apk
+eef8f27c214eb8da71278adf7e430d87bcd67d03cfe1394ac3035807eb41e70e  NeonChat-1.0.0-build20-Android.apk
 67e2610ff6c75a2c7bfc5690db27d160159536a51d71bab2e757f5cc84654af6  NeonChat-1.0.1-build5-macOS.dmg
 2bc7a465bb88a2c18f589e39d26239c54bd241579b56b3b692fbcaf95c02b204  NeonChat-1.0.0-build2-Windows-x64-Setup.exe
